@@ -9,7 +9,7 @@ _NOTE: Windows Subsystem for Linux may work but it will be a pain without WSL 2 
 As well as the following (Arch) packages:
 `base-devel`, `gmp`, `libmpc`, `mpfr`, `python3`, `ninja`, `wget`
 Or Debian, etc.:
-`build-essential`, `bison`, `flex`, `libgmp3-dev`, `libmpc-dev`, `libmpfr-dev`, `texinfo`, `python3`, `python3-pip`
+`build-essential`, `bison`, `flex`, `libgmp3-dev`, `libmpc-dev`, `libmpfr-dev`, `texinfo`, `python3`, `python3-pip`, `ninja-build`
 
 ## Toolchain
 The first step is to build the toolchain.
