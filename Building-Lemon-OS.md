@@ -7,9 +7,9 @@ _NOTE: Windows Subsystem for Linux may work but it will be a pain without WSL 2 
 * [Meson](https://mesonbuild.com/Getting-meson.html)
 
 As well as the following (Arch) packages:
-`base-devel`, `autoconf`, `gmp`, `libmpc`, `mpfr`, `python3`, `ninja`, `wget`, `qemu`
+`base-devel`, `autoconf`, `gmp`, `libmpc`, `mpfr`, `python3`, `ninja`, `wget`, `qemu`, `pip`, `nasm`
 Or Debian, etc.:
-`build-essential`, `autoconf`, `bison`, `flex`, `libgmp3-dev`, `libmpc-dev`, `libmpfr-dev`, `texinfo`, `python3`, `python3-pip`, `ninja-build`, `qemu-utils`
+`build-essential`, `autoconf`, `bison`, `flex`, `libgmp3-dev`, `libmpc-dev`, `libmpfr-dev`, `texinfo`, `python3`, `python3-pip`, `ninja-build`, `qemu-utils`, `nasm`
 
 ## Toolchain
 The first step is to build the toolchain.
