@@ -12,8 +12,8 @@ Or Debian, etc.:
 `build-essential`, `autoconf`, `bison`, `flex`, `libgmp3-dev`, `libmpc-dev`, `libmpfr-dev`, `texinfo`, `python3`, `python3-pip`, `ninja-build`, `qemu-utils`, `nasm`
 
 ## Cloning
-Make sure you use `--recursive` to get the submodules
-`git clone https://github.com/fido2020/Lemon-OS.git --recursive`
+Make sure you use `--recurse-submodules` to get the submodules
+`git clone https://github.com/fido2020/Lemon-OS.git --recurse-submodules`
 
 ## Toolchain
 The first step is to build the toolchain.
