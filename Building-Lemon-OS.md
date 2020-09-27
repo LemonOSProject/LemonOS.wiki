@@ -11,6 +11,10 @@ As well as the following (Arch) packages:
 Or Debian, etc.:
 `build-essential`, `autoconf`, `bison`, `flex`, `libgmp3-dev`, `libmpc-dev`, `libmpfr-dev`, `texinfo`, `python3`, `python3-pip`, `ninja-build`, `qemu-utils`, `nasm`
 
+## Cloning
+Make sure you use `--recursive` to get the submodules
+`git clone https://github.com/fido2020/Lemon-OS.git --recursive`
+
 ## Toolchain
 The first step is to build the toolchain.
 Open a terminal in the `Toolchain/` directory and run `./buildtoolchain.sh build`. This will build binutils and GCC for Lemon OS. This will take quite a long time (Could take 10 minutes with ~6 cores, or over 30 minutes to an hour on a less powerful computer) so you may want to go and do something else.
