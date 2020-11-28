@@ -1,7 +1,7 @@
 # Building Lemon OS
 
 ## Prerequisites
-_NOTE: Windows Subsystem for Linux may work but it will be a pain without WSL 2 as you need to be able to mount Ext2 partitions._
+_NOTE: Building on WSL2 is doable, however I strongly recommend an actual UNIX system._
 * A UNIX-like build system
 * An existing GCC toolchain
 * [Meson](https://mesonbuild.com/Getting-meson.html)
