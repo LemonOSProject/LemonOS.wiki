@@ -28,7 +28,7 @@ To build mlibc goto `Scripts/` and run `./libc.sh`. This will build mlibc. Now h
 Go to `Scripts/` and run `./configure.sh` this will configure meson for the Kernel, LibLemon and the Applications. It will then download and build zlib, libpng, freetype and nyancat.
 
 ## Creating/Obtaining disk image
-Create a VHD disk image in `Disks/` called `Lemon.vhd` with GPT and a BIOS Boot and Ext2 partition. Then install GRUB or another bootloader with Multiboot support. Or just take the easy route and grab [this image](http://lemonos.org/Disk.vhd.gz)
+Create a VHD disk image in `Disks/` called `Lemon.vhd` with GPT and a BIOS Boot and Ext2 partition. Then install GRUB or another bootloader with Multiboot support. Or just take the easy route and grab [this blank image w/ bootloader](http://lemonos.org/Disk.vhd.gz)
 
 ## Finally build and run
 In the main directory run `make disk` to build the components and a disk image. Finally `make run` to run Lemon OS with QEMU/KVM for `make vbox` to run with VirtualBox.
