@@ -7,7 +7,7 @@
 
 Install the following (Arch) packages:
 `qemu`
-Or Debian, etc.:
+Or Debian, Ubuntu, etc.:
 `qemu-utils`
 
 ## Cloning
