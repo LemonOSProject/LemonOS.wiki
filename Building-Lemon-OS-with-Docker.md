@@ -1,6 +1,4 @@
-# Building Lemon OS
-
-*It is recommended that you [build with docker](https://github.com/fido2020/Lemon-OS/wiki/Building-Lemon-OS-with-Docker), building the toolchain will takes a long time.*
+# Building Lemon OS with Docker
 
 ## Prerequisites
 * A UNIX-like build system
