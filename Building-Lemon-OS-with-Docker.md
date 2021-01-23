@@ -6,9 +6,9 @@
 * qemu-nbd
 
 Install the following (Arch) packages:
-`qemu`
+`git`, `docker`, `qemu` \
 Or Debian, Ubuntu, etc.:
-`qemu-utils`
+`git`, `docker.io`, `qemu-utils` \
 
 ## Cloning
 Make sure you use `--recurse-submodules` to get the submodules
@@ -21,7 +21,7 @@ Run ```Scripts/docker-configure.sh``` this will do the following:
 * Build most of the various ports
 
 ## Creating/Obtaining disk image
-Create a VHD disk image in `Disks/` called `Lemon.vhd` with GPT and a BIOS Boot and Ext2 partition. Then install GRUB or another bootloader with Multiboot support. Or just take the easy route and grab [this blank image w/ bootloader](http://lemonos.org/Disk.vhd.gz)
+Install the GRUB package for your distro and run `Scripts/createdisk.sh` or just take the easy route and grab [this blank image w/ bootloader](http://lemonos.org/Disk.vhd.gz)
 
 ## Finally build and run
 In the main directory run `./docker-make all` to build everything. Finally `./docker-make run` to run Lemon OS with QEMU/KVM for `./docker-make vbox` to run with VirtualBox.
