@@ -21,7 +21,7 @@ Run ```Scripts/docker-configure.sh``` this will do the following:
 * Build most of the various ports
 
 ## Creating/Obtaining disk image
-Install the GRUB package for your distro and run `Scripts/createdisk.sh` or just take the easy route and grab [this blank image w/ bootloader](http://lemonos.org/Disk.vhd.gz)
+Install the GRUB package for your distro and run `Scripts/createdisk.sh` or just take the easy route and grab [this blank image w/ bootloader](http://api.lemonos.org/Disk.vhd.gz)
 
 ## Finally build and run
 In the main directory run `./docker-make all` to build everything. Finally `./docker-make run` to run Lemon OS with QEMU/KVM for `./docker-make vbox` to run with VirtualBox.
