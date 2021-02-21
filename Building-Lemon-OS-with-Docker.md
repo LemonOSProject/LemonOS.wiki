@@ -12,7 +12,7 @@ Or Debian, Ubuntu, etc.:
 
 ## Cloning
 Make sure you use `--recurse-submodules` to get the submodules
-`git clone https://github.com/fido2020/Lemon-OS.git --recurse-submodules`
+`git clone https://github.com/LemonOSProject/LemonOS.git --recurse-submodules`
 
 ## Configuration
 Run ```Scripts/docker-configure.sh``` this will do the following:
@@ -21,7 +21,7 @@ Run ```Scripts/docker-configure.sh``` this will do the following:
 * Build most of the various ports
 
 ## Creating/Obtaining disk image
-Install the GRUB package for your distro and run `Scripts/createdisk.sh` or just take the easy route and grab [this blank image w/ bootloader](http://api.lemonos.org/Disk.vhd.gz)
+Install the GRUB package for your distro and run `Scripts/createdisk.sh`. This will create a disk image with limine as BIOS bootloader and GRUB for EFI
 
 ## Finally build and run
 In the main directory run `./docker-make all` to build everything. Finally `./docker-make run` to run Lemon OS with QEMU/KVM for `./docker-make vbox` to run with VirtualBox.
