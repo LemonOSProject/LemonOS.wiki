@@ -8,10 +8,10 @@ _NOTE: Building on WSL2 is doable, however I strongly recommend an actual UNIX s
 * An existing GCC toolchain
 * [Meson](https://mesonbuild.com/Getting-meson.html)
 
-As well as the following (Arch) packages:
-`base-devel`, `autoconf`, `python3`, `ninja`, `wget`, `qemu`, `pip`, `nasm`
-Or Debian, etc.:
-`build-essential`, `autoconf`, `python3`, `python3-pip`, `ninja-build`, `qemu-utils`, `nasm`
+As well as the following (Arch) packages:\
+`base-devel`, `autoconf`, `python3`, `ninja`, `wget`, `qemu`, `pip`, `nasm`\
+Or Debian, etc.:\
+`build-essential`, `autoconf`, `python3`, `python3-pip`, `ninja-build`, `qemu-utils`, `nasm`\
 
 ## Cloning
 Make sure you use `--recurse-submodules` to get the submodules
