@@ -3,7 +3,7 @@
 ## Prerequisites
 * A UNIX-like build system
 * Docker
-* qemu-nbd
+* qemu-img
 
 Install the following (Arch) packages:\
 `git`, `docker`, `qemu`\
