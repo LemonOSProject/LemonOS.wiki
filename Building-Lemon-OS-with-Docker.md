@@ -5,10 +5,10 @@
 * Docker
 * qemu-nbd
 
-Install the following (Arch) packages:
-`git`, `docker`, `qemu` \
-Or Debian, Ubuntu, etc.:
-`git`, `docker.io`, `qemu-utils` \
+Install the following (Arch) packages:\
+`git`, `docker`, `qemu`\
+Or Debian, Ubuntu, etc.:\
+`git`, `docker.io`, `qemu-utils`
 
 ## Cloning
 Make sure you use `--recurse-submodules` to get the submodules
